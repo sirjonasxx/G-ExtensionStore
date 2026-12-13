@@ -1,0 +1,41 @@
+{
+  "title": "AutoFurniMatic",
+  "description": "*Recycle your furni in bulk with the Furni-Matic!*\n\nOpen the Furni-Matic in Habbo and AutoFurniMatic opens an inventory window next to it. Drag the furni you want to get rid of into the list, press Start, and it recycles them 8 at a time by itself.\n\n*Features*\n> Inventory view with icons, counts and search, showing only furni the Furni-Matic accepts\n> Drag & drop, double-click, or add an exact amount\n> Fully automatic recycling that respects the Furni-Matic cooldown\n> Keep adding furni while it runs; leftovers wait until a box is full\n> Room lamp: recycling pauses while you're not in a room\n> Mystery Box Opener: opens all (or some) of your Furni-Matic boxes and lists your prizes\n> 9 languages: Türkçe, English, Português, Deutsch, Español, Suomi, Français, Italiano, Nederlands\n> Dark & light theme\n\n_Recycling can't be undone. A confirmation always shows exactly what will be recycled._",
+  "authors": [
+    {
+      "name": "durmusali44",
+      "hotel": ".tr",
+      "username": "durmusali44",
+      "discord": null,
+      "twitter": null
+    }
+  ],
+  "version": "1.0",
+  "categories": ["Usability"],
+
+  "source": "https://github.com/allysinvirtual/G-Earth-AutoFurniMatic",
+  "readme": "https://github.com/allysinvirtual/G-Earth-AutoFurniMatic/blob/main/README.md",
+  "releases": "https://github.com/allysinvirtual/G-Earth-AutoFurniMatic/releases",
+
+  "stable": true,
+
+  "framework": {
+    "name": "Native",
+    "version": "1.5.3"
+  },
+
+  "language": "Java",
+  "commands": {
+    "default": ["java", "-jar", "AutoFurniMatic.jar", "-c", "{cookie}", "-p", "{port}", "-f", "{filename}"]
+  },
+
+  "compatibility": {
+    "systems": ["Windows", "Linux", "Mac"],
+    "clients": ["Flash"]
+  },
+
+  "submissionDate": "13-12-2026 19:04:38",
+  "updateDate": "13-12-2026 19:04:38",
+
+  "isOutdated": false
+}
